@@ -26,9 +26,9 @@ Dedicated and result-oriented Computer Science student with strong technical and
 
 <p align="left">
 <strong>SSRGNet: Structure-Aware Protein Secondary Structure Prediction</strong><br>
-Disha Varshney, Samarth Garg, Sarthak Tyagi, Mihir Mashruwala, Nayan Deep, Deeksha Varshney<br>
-Genomics, Proteomics &amp; Bioinformatics (GPB)<br>
-<strong>Submitted to GPB (Oxford University Press)</strong>
+<strong>Submitted for Review</strong><br>
+Genomics, Proteomics &amp; Bioinformatics (GPB) | Oxford University Press<br>
+Disha Varshney, Samarth Garg, Sarthak Tyagi, Mihir Mashruwala, Nayan Deep, Deeksha Varshney
 </p>
 
 ###
